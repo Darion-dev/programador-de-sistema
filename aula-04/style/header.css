@@ -1,0 +1,70 @@
+.announcement-bar{
+    padding: 9px 16px;
+    color: var(--cor-branca);
+    background-color: var(--cor-preta);
+    text-align: center;
+}
+.announcement-bar{
+    font-size: 10px;
+    letter-spacing: 1.8px;
+}
+.site-header{
+    position: sticky; /* sticky no position permite que o cabeçalho seja uma mistura de estatico e absolute, quando no topo do site ele fica fixo quando descemos o site, ele fica estatico e acompanha você.*/
+    top: 0;
+    z-index: 10; /* z- index trabalha na profundidade do componente */
+    width: 100%;
+    background-color: var(--cor-branca);
+    border-bottom: 1px solid #e8e8e8; /* cria uma borda só na parte inferior */
+}
+.header-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    max-width: 1440px;
+    min-height: 78px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+.logo{
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    flex-shrink: 0; /* permite o objeto a ser flexivel(padrão = 1) e quando 0 o objeto fica com um tamanho fixo(inflexivel)*/
+}
+
+.logo span{
+    color: #777777;
+}
+.main-nav,.header-action{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+.main-nav a,.header-action a{
+    position: relative;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.header-action a{
+    transition: 0.25s;
+}
+.main-nav a::after{
+    position: absolute;
+    right: 0;
+    bottom: -7px;
+    left: 0;
+    height: 1px;
+    background-color: var(--cor-preta);
+    content: "";
+    transform: scaleX(0);
+    transition: transform 0.25s ease;
+}
+.main-nav a:hover::after{
+    transform: scaleX(1);
+}
+.header-action a:hover{
+    color: #888888;
+}
+

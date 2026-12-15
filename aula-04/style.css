@@ -1,0 +1,26 @@
+@import url("style/header.css");
+@import url("style/hero.css");
+
+:root{
+    --cor-branca: #ffffff;
+    --cor-preta: #111111;
+
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    color: var(--cor-preta);
+    background-color: var(--cor-branca);
+    font-family: Arial, Helvetica, sans-serif;
+}
+a{
+    color: inherit; /* cor texto, seja forcadamente a cor do pai*/
+    text-decoration: none;
+}
