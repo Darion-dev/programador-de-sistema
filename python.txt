@@ -1,0 +1,16 @@
+no python ** vira potencia qulaquer numero na frente do x x**0.5 vira raiz quadrada
+/ divisao de numero inteiro
+% divisao por resto
+resto 0 ou 2 é par
+print(f"{divisao:.2f}") para deixar com duas casas decimais
+== -> igual
+is -> comparaçao se é idêntico
+!= -> diferente
+> ->maior
+< ->menor
+>= ->maior ou igual
+<= ->menor ou igual
+! -> exclamação = negação
+and -> E
+or -> OU
+not -> não
