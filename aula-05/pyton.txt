@@ -1,0 +1,7 @@
+str= abreviasao string
+int = numero inteiro
+float = numero quebrado
+boolean= define se algo verdadeiro/true  ou falso/false sempre letra maiuscula
+() tupla
+[] lista
+{} dicionario
