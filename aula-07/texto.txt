@@ -1,0 +1,11 @@
+processo input ("texto decorativo")-> digitar no terminal
+1- digitar o nome do produto
+2- a variavel armazena antes de se mandado para banco
+3- processamento de envio do banco, necessariamente a variavel retorna ao estaddo zero ou permanece com a informaçao ate ser subtituida
+
+processo OUtput
+
+1- vai ao banco consultar
+2- Se encontrar ele retorna com uma lista de informação (tupla)
+3- exibi para o usuário
+ 
